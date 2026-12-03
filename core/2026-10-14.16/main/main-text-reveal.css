@@ -1,0 +1,32 @@
+.text-reveal__accessible {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.text-reveal__group { white-space: nowrap; }
+.text-reveal__letter { opacity: calc(.22 + .78 * var(--fill)); }
+
+.text-reveal[data-reveal-mode="rise"] .text-reveal__letter {
+  --ink: var(--reveal-ink, #f3f4ff);
+  --edge: calc(var(--fill) * 100%);
+  opacity: 1;
+  background: linear-gradient(to top, var(--ink) var(--edge), color-mix(in srgb, var(--ink) 22%, transparent) var(--edge));
+  background-clip: text;
+  color: transparent;
+}
+
+.text-reveal[data-reveal-mode="focus"] .text-reveal__letter {
+  display: inline-block;
+  opacity: calc(.22 + .78 * var(--fill));
+  filter: blur(calc(.15em * (1 - var(--fill))));
+  transform: translateY(calc(.10em * (1 - var(--fill))));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .text-reveal__letter { --fill: 1 !important; }
+}
