@@ -3,8 +3,24 @@
 // с тем же id ("tg-<номер поста>") и перекрывает эту карточку. Тип карточки — по хештегу поста (см. TAG_MAP в tg-news.mjs).
 window.RGBY_NEWS_TG = {
   "channel": "rgby_feed",
-  "updated": "2026-12-03T19:56:12Z",
+  "updated": "2026-12-04T19:25:21Z",
   "list": [
+    {
+      "id": "tg-773",
+      "source": "tg",
+      "status": "published",
+      "date": "2026-12-04",
+      "tag": "Событие",
+      "layout": "vertical",
+      "title": "сообщение в 17:59",
+      "excerpt": "ты ещё у компа? тут созвон на 5 минут",
+      "cover": "news/tg/773.jpg",
+      "body": "ты ещё у компа? тут созвон на 5 минут",
+      "html": "<p><blockquote>ты ещё у компа? тут созвон на 5 минут</blockquote></p>",
+      "link": "https://t.me/rgby_feed/773",
+      "video": true,
+      "ratio": 0.563
+    },
     {
       "id": "tg-772",
       "source": "tg",
