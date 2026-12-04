@@ -1,0 +1,73 @@
+/* Одинаковая геометрия обеих полос на дробном масштабе шапки. */
+.rg-burger { gap: 10px; }
+.rg-burger i { flex: 0 0 2px; }
+.rg-burger--open i:first-child { transform: translateY(6px) rotate(45deg); }
+.rg-burger--open i:last-child { transform: translateY(-6px) rotate(-45deg); }
+
+@media (max-width: 599px) {
+  :root { --rgby-dialog-peek: max(36px, env(safe-area-inset-top)); }
+
+  .rg-modal__scrim, .rl-m[role="dialog"], .menu[role="dialog"] {
+    background: rgba(6,16,37,.62);
+    -webkit-backdrop-filter: blur(4px);
+    backdrop-filter: blur(4px);
+  }
+
+  .rg-modal .rg-modal__panel {
+    align-self: flex-end;
+    block-size: calc(100% - var(--rgby-dialog-peek));
+  }
+
+  body:has(.rg-modal--open, .rl-m, .menu--open) .ck { visibility: hidden; }
+
+  .rl-m[role="dialog"] { padding-block-start: calc(var(--rgby-dialog-peek) + 52px); }
+  .rl-m::before {
+    content: "";
+    position: absolute;
+    inset: var(--rgby-dialog-peek) 0 0;
+    z-index: -1;
+    background: var(--rgby-ink);
+  }
+  .rl-m .rl-m__x { top: calc(var(--rgby-dialog-peek) + var(--margin)); }
+  .menu .menu__bg { inset-block-start: var(--rgby-dialog-peek); }
+  .menu .menu__in {
+    margin-block-start: var(--rgby-dialog-peek);
+    block-size: calc(100% - var(--rgby-dialog-peek));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .award-inside-years .award-year-group { grid-template-columns: minmax(0, 1fr); gap: .45rem; justify-items: start; }
+  .award-inside-years .award-year-group > .award-year { margin-block-start: 0; }
+
+  .nx-t__body { min-inline-size: 0; overflow-wrap: anywhere; }
+  .nx .nx-t--txt .nx-t__in { container-type: inline-size; }
+  .nx .nx-t--txt .nx-t__body > b {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+    font-size: clamp(22px, 12cqi, 30px);
+    line-height: 1.04;
+    text-wrap: pretty;
+  }
+  .nx .nx-t--txt .nx-t__p { -webkit-line-clamp: 3; }
+  .nx-t__end-t, .nwa__t { overflow-wrap: anywhere; }
+
+  .mh--wl .mh-wl__t figcaption {
+    inset-inline: clamp(4px, 1.3vw, 8px);
+    inset-block-end: clamp(4px, 1.3vw, 8px);
+    padding: 3px 4px;
+    background: rgba(6,16,37,.52);
+  }
+  .mh--wl .mh-wl__t figcaption .t-label { display: none; }
+  .mh--wl .mh-wl__t figcaption b {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    font-size: clamp(10px, 2.8vw, 12px);
+    line-height: 1.12;
+  }
+}

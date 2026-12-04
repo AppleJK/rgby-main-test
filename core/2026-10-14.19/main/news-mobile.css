@@ -1,0 +1,34 @@
+.nx-sh__prog--after { display: block; }
+
+@media (max-width: 599px) {
+  .nx--v6 .nx-sh__nav--l { display: none; }
+  .nx-sh__nav .nx-sh__arr { display: none; }
+  .nx-sh {
+    --nx-mobile-width: calc(100vw - var(--margin) - 6px);
+    --nx-mobile-cover: calc(var(--nx-mobile-width) / 1.778);
+    --nx-mobile-caption: min(58vw, 230px);
+  }
+  .nx-sh .nx-t { height: calc(var(--nx-mobile-cover) + max(146px, 38vw)); }
+  .nx-sh .nx-t:not(.nx-t--txt):not(.nx-t--end) {
+    width: min(var(--nx-mobile-width), max(var(--nx-mobile-caption), calc(var(--nx-mobile-cover) * var(--nx-cover-ratio))));
+  }
+  .nx-sh .nx-t__media {
+    flex: 0 0 var(--nx-mobile-cover);
+    inline-size: min(100%, calc(var(--nx-mobile-cover) * var(--nx-cover-ratio)));
+    aspect-ratio: auto;
+  }
+  .nx .nx-sh .nx-t .nx-t__media > i {
+    inset: 0 !important;
+    translate: none !important;
+    scale: 1 !important;
+    background-size: contain;
+    background-position: left center;
+    background-repeat: no-repeat;
+  }
+  .nx-sh .nx-t:not(.nx-t--txt) .nx-t__body > b {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+}

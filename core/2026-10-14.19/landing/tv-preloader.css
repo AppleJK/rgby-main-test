@@ -1,0 +1,9 @@
+.pl--x-crt.pl--exit .pl__screen,
+.pl--x-crt.pl--exit .pl__stage,
+.pl--x-crt.pl--exit .pl__glow { animation-duration: .46s; }
+.pl--x-fade.pl--exit,
+.pl--A.pl--exit,
+.pl--A.pl--exit .pl__stage,
+.pl--A.pl--exit .pl__foot,
+.pl--B.pl--exit .pl__half { transition-duration: .46s; }
+.pl--x-cubes.pl--exit .pl__tiles i { animation-duration: .25s; animation-delay: calc(var(--dl) * .25); }

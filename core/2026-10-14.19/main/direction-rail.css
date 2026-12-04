@@ -1,0 +1,84 @@
+.direction-rail, .hb-lead--mobile { display: none; }
+
+@media (max-width: 599px) {
+  .hb--strips .hb-sr, .hb-lead--desktop { display: none; }
+  .hb-lead--mobile { display: inline; }
+  .hb--strips .m-head { margin-block-end: 24px; }
+  .direction-rail {
+    display: block;
+    margin-inline: calc(-1 * var(--margin));
+    --card-width: min(74vw, 360px);
+    --card-height: clamp(265px, 78vw, 350px);
+  }
+  .direction-rail--frames {
+    --card-width: min(86vw, 400px);
+    --card-height: clamp(211px, 65vw, 290px);
+  }
+  .direction-rail__viewport {
+    position: relative;
+    display: flex;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scrollbar-width: none;
+    cursor: grab;
+    user-select: none;
+  }
+  .direction-rail__viewport::-webkit-scrollbar { display: none; }
+  .direction-rail__viewport.is-dragging { cursor: grabbing; }
+  .direction-rail__group {
+    display: flex;
+    flex: none;
+    gap: 2px;
+    padding: 0 2px 0 0;
+    margin: 0;
+    list-style: none;
+  }
+  .direction-rail__card {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: flex-end;
+    inline-size: var(--card-width);
+    min-block-size: var(--card-height);
+    padding: clamp(14px, 4.7vw, 22px);
+    background-color: var(--rgby-ink);
+  }
+  .direction-rail__image, .direction-rail__card::before {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .direction-rail__image {
+    z-index: -2;
+    background: center / cover no-repeat;
+    filter: grayscale(.55) contrast(1.05);
+  }
+  .direction-rail__card::before {
+    content: "";
+    z-index: -1;
+    background: linear-gradient(180deg,rgba(6,16,37,.66),rgba(6,16,37,.12) 48%,rgba(6,16,37,.85)),rgb(var(--c));
+    opacity: .63;
+    mix-blend-mode: multiply;
+  }
+  .direction-rail__copy {
+    display: grid;
+    gap: 7px;
+    min-inline-size: 0;
+    text-shadow: 0 1px 9px rgba(6,16,37,.8);
+  }
+  .direction-rail__copy h3 {
+    margin: 0;
+    font-size: clamp(22px, 6.7vw, 33px);
+    line-height: 1.05;
+    letter-spacing: -.05em;
+    overflow-wrap: anywhere;
+  }
+  .direction-rail__copy p {
+    margin: 0;
+    font-size: clamp(14px, 3.9vw, 17px);
+    line-height: 1.25;
+    opacity: .88;
+    overflow-wrap: anywhere;
+  }
+  .direction-rail { padding-block-end: 14px; }
+}
