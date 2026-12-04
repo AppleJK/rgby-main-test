@@ -1,0 +1,11 @@
+.nx-sh__prog--after { display: block; }
+
+@media (max-width: 599px) {
+  .nx--v6 .nx-sh__nav--l { display: none; }
+  .nx-sh__nav .nx-sh__arr { display: none; }
+  .nx-sh {
+    --nx-cover-height: calc(var(--nx-card-max) / 1.778);
+    --nx-copy-height: max(146px, 38vw);
+    --nx-card-min: min(58vw, 230px);
+  }
+}
