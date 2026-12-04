@@ -1,0 +1,15 @@
+@media (max-width: 599px) {
+  .nx--v6 .nx-sh__nav--l { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .nx-sh__nav .nx-sh__arr { display: none; }
+  .nx--v6 .nx-sh__nav--l .nx-sh__prog { grid-row: 1; }
+
+  .nx-sh { --nx-mobile-cover: clamp(188px, 62vw, 265px); }
+  .nx-sh .nx-t { height: calc(var(--nx-mobile-cover) + max(146px, 38vw)); }
+  .nx-sh .nx-t__media { flex: 0 0 var(--nx-mobile-cover); aspect-ratio: auto; }
+  .nx-sh .nx-t:not(.nx-t--txt) .nx-t__body > b {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+}
