@@ -10,6 +10,7 @@
 // Чёткую обложку можно поставить в CMS; полный кадр из ролика — только через Telegram-бота с правами в канале (не подключён).
 // Где работает: на стенде — GitHub Actions (.github/workflows/tg-news.yml, раз в 30 мин), на сервере — systemd-таймер.
 // Безопасность: если канал прочитать не удалось целиком (ошибка сети, пустой ответ) — ничего не записывает.
+import { firstBlock, coverFromPage } from "./articles.mjs";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -19,7 +20,9 @@ const CH = String(arg("channel", "rgby_feed"));
 const DRY = !!arg("dry", false);
 // Сколько последних постов держать на сайте (пользователь, 11.11): в блоке 15, ещё 5 — запас, если часть скрыть в CMS. Старее — только в канале.
 const KEEP = Math.max(1, +arg("keep", 20) || 20);
-const OUT_JS = path.join(SITE, "content/news/telegram.js");
+const BASE_JS = path.join(SITE, "content/news/telegram.js");
+const OUT_JS = path.resolve(String(arg("output", BASE_JS)));
+const RETAIN_IMAGES = !!arg("retain-images", false);
 const IMG_DIR = path.join(SITE, "assets/images/news/tg");
 const UA = "Mozilla/5.0 (compatible; rgby-site-news/1.0)";
 
@@ -78,7 +81,7 @@ function parsePage(html) {
     // все картинки поста по порядку (альбом — несколько фото и видео): фото — сама картинка, видео — его превью
     const items = [...p.matchAll(/class="tgme_widget_message_(photo_wrap|video_thumb|roundvideo_thumb)[^"]*"[^>]*style="([^"]*)"/g)].map(m => ({ url: bgUrl(m[2]), video: m[1] !== "photo_wrap" })).filter(x => x.url);
     const lp = /class="link_preview_(?:right_)?image[^"]*"[^>]*style="([^"]*)"/.exec(p);
-    out.push({ id, service, date: tm ? tm[1] : "", text, raw, photos, vthumb, video, items, preview: lp ? bgUrl(lp[1]) : "" });
+    out.push({ id, unsupported: p.includes("message_media_view_in_telegram"), service, date: tm ? tm[1] : "", text, raw, photos, vthumb, video, items, preview: lp ? bgUrl(lp[1]) : "" });
   }
   return out;
 }
@@ -186,15 +189,40 @@ function imgSize(b) {
 }
 
 function readOld() {
-  try { const w = {}; new Function("window", fs.readFileSync(OUT_JS, "utf8"))(w); return w.RGBY_NEWS_TG || null; } catch (e) { return null; }
+  const file = fs.existsSync(OUT_JS) ? OUT_JS : BASE_JS;
+  if (!fs.existsSync(file)) return null;
+  return JSON.parse(fs.readFileSync(file, "utf8").split("window.RGBY_NEWS_TG = ")[1].trim().replace(/;$/, ""));
 }
 
 async function main() {
-  const posts = (await crawl()).filter(m => !m.service && (m.text || m.photos.length || m.vthumb.length)).slice(0, KEEP);
+  const page = (await crawl()).filter(m=>!m.service);
   const old = readOld();
-  if (!posts.length) { if (old && old.list && old.list.length) throw new Error("канал прочитан пустым, а в файле " + old.list.length + " карточек — ничего не меняю"); }
-  const cards = posts.map(card);
   if (!DRY) fs.mkdirSync(IMG_DIR, { recursive: true });
+  let profile;
+  const posts = [], cards = [];
+  for (const m of page) {
+    if (cards.length >= KEEP) break;
+    let c;
+    if (!c && (m.text || m.items.length)) c = card(m);
+    if (!c && m.unsupported) {
+      // The public page truncates the description. Never substitute the channel avatar.
+      const link = 'https://t.me/'+CH+'/'+m.id;
+      const previous = old?.list?.find(p=>p.id==='tg-'+m.id && p.previewOnly);
+      const html = await get(link).catch(()=>'');
+      const text = decode(/<meta property="og:description" content="([^"]+)"/.exec(html)?.[1] || '').trim();
+      if (text) {
+        const {title,body} = firstBlock(text);
+        profile ??= await get('https://t.me/'+CH).catch(()=>'');
+        const preview = await coverFromPage(html,profile,get).catch(()=>'');
+        c = {...card({...m, text:title+'\n'+body, preview}), title, titleFull:undefined, body,
+          excerpt:cut(body.split('\n').at(-1),LIM.excerpt),tag:'Статья',previewOnly:true};
+        if(!preview && previous?.cover) Object.assign(c,{cover:previous.cover,layout:previous.layout,ratio:previous.ratio});
+      } else c = previous;
+      console.log('Telegram web preview:',m.id,c?.cover?'cover':'no public cover');
+    }
+    if (c) { cards.push(c); posts.push(m); }
+  }
+  if (!cards.length) throw Error('Empty feed; previous version retained');
   for (const c of cards) {
     if (!c._media) continue;
     // все картинки поста; ratio — пропорции: карточка и окно на сайте берут форму картинки и не обрезают её (текст на обложках постов)
@@ -214,7 +242,7 @@ async function main() {
   }
   cards.forEach(c => { delete c._media; delete c._items; if (!c.video) delete c.video; if (!c.titleFull) delete c.titleFull; });
   // картинки постов, ушедших из последних KEEP (или удалённых из канала), — убираем; кроме тех, на которые ссылаются правки в CMS (news.js)
-  if (!DRY && fs.existsSync(IMG_DIR)) {
+  if (!DRY && !RETAIN_IMAGES && fs.existsSync(IMG_DIR)) {
     let own = [];
     try { const w = {}; new Function("window", "localStorage", fs.readFileSync(path.join(SITE, "content/news/news.js"), "utf8"))(w, { getItem: () => null }); own = (w.RGBY_NEWS && w.RGBY_NEWS.list) || []; } catch (e) {}
     const keep = new Set(cards.concat(own).flatMap(c => [c.cover, ...(c.gallery || []).map(g => g.src)]).filter(Boolean).map(s => path.basename(s))); for (const f of fs.readdirSync(IMG_DIR)) if (/^\d+(-\d+)?\.jpg$/.test(f) && !keep.has(f)) fs.unlinkSync(path.join(IMG_DIR, f)); }
@@ -222,7 +250,7 @@ async function main() {
   const tagStat = cards.reduce((a, c) => (a[c.tag] = (a[c.tag] || 0) + 1, a), {});
   console.log(`Канал @${CH}: постов ${posts.length}, карточек ${cards.length} (${Object.entries(tagStat).map(([k, v]) => k + " " + v).join(", ")}), с обложкой ${cards.filter(c => c.cover).length}, видео ${cards.filter(c => c.video).length}, альбомов ${cards.filter(c => c.gallery).length} (картинок в них ${cards.reduce((a, c) => a + (c.gallery || []).length, 0)})`);
   if (DRY) { cards.slice(0, 40).forEach(c => console.log(`  ${c.id} ${c.date} [${c.tag}] ${c.layout}${c.video ? " видео" : ""} · ${c.title} | ${c.excerpt.slice(0, 70)}`)); return; }
-  if (same) { console.log("Изменений нет."); return; }
+  if (same && fs.existsSync(OUT_JS)) { console.log("Изменений нет."); return; }
   const now = new Date().toISOString().replace(/\.\d+Z$/, "Z");
   const js = `// RGBY · новости из Telegram-канала @${CH} — файл пишет робот (tools/telegram/tg-news.mjs; на стенде — GitHub Actions, раз в 30 мин).
 // Руками не править: перезапишется. Поправить или скрыть карточку — в CMS новостей: правка сохраняется в content/news/news.js
@@ -230,7 +258,9 @@ async function main() {
 window.RGBY_NEWS_TG = ${JSON.stringify({ channel: CH, updated: now, list: cards }, null, 2)};
 `;
   fs.mkdirSync(path.dirname(OUT_JS), { recursive: true });
-  fs.writeFileSync(OUT_JS, js);
+  const tmp = OUT_JS + ".tmp-" + process.pid;
+  fs.writeFileSync(tmp, js);
+  fs.renameSync(tmp, OUT_JS);
   console.log("Записано: content/news/telegram.js" + (old ? ` (было ${old.list.length}, стало ${cards.length})` : ""));
 }
 main().catch(e => { console.error("Ошибка:", e.message); process.exit(1); });
