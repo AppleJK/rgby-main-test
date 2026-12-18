@@ -3,8 +3,23 @@
 // с тем же id ("tg-<номер поста>") и перекрывает эту карточку. Тип карточки — по хештегу поста (см. TAG_MAP в tg-news.mjs).
 window.RGBY_NEWS_TG = {
   "channel": "rgby_feed",
-  "updated": "2026-12-18T08:42:37Z",
+  "updated": "2026-12-18T15:42:40Z",
   "list": [
+    {
+      "id": "tg-802",
+      "source": "tg",
+      "status": "published",
+      "date": "2026-12-18",
+      "tag": "Событие",
+      "layout": "vertical",
+      "title": "Сделали сами себе подарок на новый год - обновили сайт!",
+      "excerpt": "В течение последних пяти месяцев по чуть-чуть собирали кейсы, писали тексты и придумывали визуал. Теперь ждём ваших оценок Заходите: rgby.ru",
+      "cover": "news/tg/802.jpg",
+      "body": "В течение последних пяти месяцев по чуть-чуть собирали кейсы, писали тексты и придумывали визуал. Теперь ждём ваших оценок 🐶\nЗаходите: rgby.ru",
+      "html": "<p>В течение последних пяти месяцев по чуть-чуть собирали кейсы, писали тексты и придумывали визуал. Теперь ждём ваших оценок 🐶<br>Заходите: <a href=\"https://rgby.ru/?utm_source=telegram&amp;amp;utm_medium=messenger&amp;amp;utm_campaign=site_update&amp;amp;utm_content=post_01\" target=\"_blank\" rel=\"noopener\">rgby.ru</a></p>",
+      "link": "https://t.me/rgby_feed/802",
+      "ratio": 0.843
+    },
     {
       "id": "tg-801",
       "source": "tg",
@@ -331,22 +346,6 @@ window.RGBY_NEWS_TG = {
       "cover": "",
       "body": "",
       "link": "https://t.me/rgby_feed/774"
-    },
-    {
-      "id": "tg-773",
-      "source": "tg",
-      "status": "published",
-      "date": "2026-12-04",
-      "tag": "Событие",
-      "layout": "vertical",
-      "title": "сообщение в 17:59",
-      "excerpt": "ты ещё у компа? тут созвон на 5 минут",
-      "cover": "news/tg/773.jpg",
-      "body": "ты ещё у компа? тут созвон на 5 минут",
-      "html": "<p><blockquote>ты ещё у компа? тут созвон на 5 минут</blockquote></p>",
-      "link": "https://t.me/rgby_feed/773",
-      "video": true,
-      "ratio": 0.563
     }
   ]
 };
