@@ -3,8 +3,23 @@
 // с тем же id ("tg-<номер поста>") и перекрывает эту карточку. Тип карточки — по хештегу поста (см. TAG_MAP в tg-news.mjs).
 window.RGBY_NEWS_TG = {
   "channel": "rgby_feed",
-  "updated": "2026-12-21T07:48:54Z",
+  "updated": "2026-12-22T14:55:22Z",
   "list": [
+    {
+      "id": "tg-809",
+      "source": "tg",
+      "status": "published",
+      "date": "2026-12-22",
+      "tag": "Событие",
+      "layout": "vertical",
+      "title": "🏻",
+      "excerpt": "",
+      "cover": "news/tg/809.jpg",
+      "body": "",
+      "link": "https://t.me/rgby_feed/809",
+      "video": true,
+      "ratio": 0.563
+    },
     {
       "id": "tg-803",
       "source": "tg",
@@ -355,21 +370,6 @@ window.RGBY_NEWS_TG = {
       "cover": "",
       "body": "",
       "link": "https://t.me/rgby_feed/776"
-    },
-    {
-      "id": "tg-775",
-      "source": "tg",
-      "status": "published",
-      "date": "2026-12-05",
-      "tag": "Событие",
-      "layout": "vertical",
-      "title": "Видео в Telegram",
-      "excerpt": "",
-      "cover": "news/tg/775.jpg",
-      "body": "",
-      "link": "https://t.me/rgby_feed/775",
-      "video": true,
-      "ratio": 1
     }
   ]
 };
