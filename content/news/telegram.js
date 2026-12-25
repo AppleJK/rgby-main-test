@@ -3,8 +3,24 @@
 // с тем же id ("tg-<номер поста>") и перекрывает эту карточку. Тип карточки — по хештегу поста (см. TAG_MAP в tg-news.mjs).
 window.RGBY_NEWS_TG = {
   "channel": "rgby_feed",
-  "updated": "2026-12-25T08:54:00Z",
+  "updated": "2026-12-25T16:28:27Z",
   "list": [
+    {
+      "id": "tg-818",
+      "source": "tg",
+      "status": "published",
+      "date": "2026-12-25",
+      "tag": "Событие",
+      "layout": "vertical",
+      "title": "С наступающим Новым годом, коллеги",
+      "excerpt": "Классных проектов и новых впечатлений! И пусть под ёлкой вас ждут только самые лучшие подарки",
+      "cover": "news/tg/818.jpg",
+      "body": "Классных проектов и новых впечатлений!\nИ пусть под ёлкой вас ждут только самые лучшие подарки 🐶",
+      "html": "<p>Классных проектов и новых впечатлений!<br>И пусть под ёлкой вас ждут только самые лучшие подарки 🐶</p>",
+      "link": "https://t.me/rgby_feed/818",
+      "video": true,
+      "ratio": 0.563
+    },
     {
       "id": "tg-813",
       "source": "tg",
@@ -381,19 +397,6 @@ window.RGBY_NEWS_TG = {
       "html": "<p><b>Победитель —</b><a href=\"https://dprofile.ru/case/167275/case\" target=\"_blank\" rel=\"noopener\"> </a><a href=\"https://dprofile.ru/case/167275/case\" target=\"_blank\" rel=\"noopener\">RGBY — «Оформление ID-роликов для ТВ-3»;</a></p><h4>Призёры:</h4><p>—<a href=\"https://dprofile.ru/case/198131/case\" target=\"_blank\" rel=\"noopener\"> </a><a href=\"https://dprofile.ru/case/198131/case\" target=\"_blank\" rel=\"noopener\">tribute cg — «Домклик. Маленькие истории больших сделок»;</a><br>—<a href=\"https://dprofile.ru/case/166607/case\" target=\"_blank\" rel=\"noopener\"> </a><a href=\"https://dprofile.ru/case/166607/case\" target=\"_blank\" rel=\"noopener\">MGC Creative Studio — «Однажды в Анапе | Анимационный ролик»;</a><br>—<a href=\"https://dprofile.ru/case/168517/case\" target=\"_blank\" rel=\"noopener\"> </a><a href=\"https://dprofile.ru/case/168517/case\" target=\"_blank\" rel=\"noopener\">Cosmos Project — «LEGO DAY | МЕГАМАРКЕТ»;</a><br>—<a href=\"https://dprofile.ru/case/158316/case\" target=\"_blank\" rel=\"noopener\"> </a><a href=\"https://dprofile.ru/case/158316/case\" target=\"_blank\" rel=\"noopener\">1:30 Studio | Poltorashka — «Яндекс 360 | 3D explainer video»</a>.</p><p><b>Поздравляем авторов лучших работ </b>— ваши проекты вдохновляют и задают ориентиры для всей дизайн-индустрии!</p><p>Благодарим всех участников за идеи, эксперименты и труд, вложенный в проекты. А членам жюри — за внимательную оценку каждой работы и профессиональный взгляд.</p><p>Оставайтесь с нами, чтобы первыми узнать о старте новой премии!</p>",
       "link": "https://t.me/rgby_feed/781",
       "ratio": 1.333
-    },
-    {
-      "id": "tg-780",
-      "source": "tg",
-      "status": "published",
-      "date": "2026-12-05",
-      "tag": "Событие",
-      "layout": "text",
-      "title": "Спасибо всем",
-      "excerpt": "",
-      "cover": "",
-      "body": "",
-      "link": "https://t.me/rgby_feed/780"
     }
   ]
 };
