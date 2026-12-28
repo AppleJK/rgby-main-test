@@ -3,8 +3,45 @@
 // с тем же id ("tg-<номер поста>") и перекрывает эту карточку. Тип карточки — по хештегу поста (см. TAG_MAP в tg-news.mjs).
 window.RGBY_NEWS_TG = {
   "channel": "rgby_feed",
-  "updated": "2026-12-25T16:28:27Z",
+  "updated": "2026-12-28T09:40:35Z",
   "list": [
+    {
+      "id": "tg-819",
+      "source": "tg",
+      "status": "published",
+      "date": "2026-12-28",
+      "tag": "Дайджест",
+      "layout": "vertical",
+      "title": "Понедельник, включаемся!",
+      "excerpt": "Последний дайджест года. Мандарины уже на столе, а подарочки под ёлкой Новости, которые вы могли пропустить 1. У HBO вышли первые две серии «Гарри Поттера и…",
+      "cover": "news/tg/819.jpg",
+      "body": "Последний дайджест года. Мандарины уже на столе, а подарочки под ёлкой 🎁\n\n🗂 Новости, которые вы могли пропустить\n1. У HBO вышли первые две серии «Гарри Поттера и философского камня». Для сезона построили 207 декораций, а классы Хогвартса связали коридорами. Третья серия - 4 января по Москве.\n2. Sostav назвал тройку лучшей наружки года. В ней «Аэрофлот», «Авито Авто» и «Вкусно — и точка». Кто какое место занял, узнаем на «Большой рыбе».\n3. «Авиасейлс» поставил синюю бочку с квасом на Пхукете. Наливают у Central Festival Phuket до 13 января. Даже в отпуске от них не улететь.\n4. С 29 декабря во «Вкусно — и точка» появятся игрушки по второму «Волшебнику Изумрудного города». Коробка «Кидз Комбо» превращается в замок: по перфорации можно поднять башни и открыть ворота.\n\n🗂 Дизайн и индустрия: что нас заинтересовало\n1. У Hiberg новая айдентика от «ТУТКОВБУДКОВ». Две горные вершины в логотипе собрали в один знак, а чёрно-зелёное свечение перенесли на сайт, карточки товаров и наружку.\n2. Google показал, как перерисовал логотип. Взяли за основу Google Sans Flex, вручную довели формы G и обеих o, сделали цвета ярче.\n3. Дрипы в банке для краски. Так LINII, TALATU и The Welder Catherine сделали мерч, который вошёл в тройку лауреатов Sostav по брендингу.\n4. На Netflix вышел новый фильм Финчера про Клиффа Бута. Смотрим, как команда собрала Лос-Анджелес 1977-го. Для кинотеатра из первой сцены, например, склеили несколько локаций и декораций.\n\n🗂 Рекомендуем посмотреть\n1. Конструктор снежинок- снежинку можно скачать в SVG или PNG, схему сгибов и вырезов - в PDF.\n2. История страны в 38 новогодних открытках. От первых послереволюционных поздравлений до зайцев Владимира Зарубина.\n3. «Спасибо, что поменяли нам шрифт». Дмитрий Николаев из BBDO разобрал пять ребрендингов года. Четыре из них, по его словам, пришлось погуглить.\n4. PaperPop - рисованная покадровая анимация прямо в браузере. Аарон Блейз, сорежиссёр «Братца медвежонка», показывает, как оживить лису. Есть бесплатная версия.\n\n🗂 Визуалы, которые мы заметили\n1. Sainsbury’s и Sketch Events подвесили фургон и сани над Лондоном. Олени гонятся за фургоном с морковкой. Фургон настоящий, его облегчили и подняли краном.\n2. 17 праздничных кампаний мира: есть кукольный стоп-моушн e.l.f. и лампочки «Сбера» на городских деревьях.\n3. В «Гараже» до 10 января собирают ёлочные игрушки по мотивам модернизма. Отталкиваются от бетона, стекла, стали и дерева.\n4. План на январь после оливье: в дюссельдорфском Kunstpalast поставили тренажёры среди картин и скульптур.",
+      "html": "<p>Последний дайджест года. Мандарины уже на столе, а подарочки под ёлкой 🎁</p><h4>🗂 Новости, которые вы могли пропустить</h4><p>1. У HBO вышли первые две серии «<a href=\"https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas\" target=\"_blank\" rel=\"noopener\">Гарри Поттера и философского камня</a>». Для сезона построили <a href=\"https://www.timeout.com/news/where-was-the-new-harry-potter-filmed-all-the-locations-behind-hbos-lavish-new-philosophers-stone-122426\" target=\"_blank\" rel=\"noopener\">207 декораций</a>, а классы Хогвартса связали коридорами. Третья серия - 4 января по Москве.<br>2. Sostav назвал <a href=\"https://www.sostav.ru/publication/itogi-goda-2026-luchshaya-print-autdor-reklama-89758.html\" target=\"_blank\" rel=\"noopener\">тройку лучшей наружки года</a>. В ней «Аэрофлот», «Авито Авто» и «Вкусно — и точка». Кто какое место занял, узнаем на «Большой рыбе».<br>3. «Авиасейлс» <a href=\"https://t.me/aviasales/13119\" target=\"_blank\" rel=\"noopener\">поставил синюю бочку с квасом на Пхукете</a>. Наливают у Central Festival Phuket до 13 января. Даже в отпуске от них не улететь.<br>4. С 29 декабря во «Вкусно — и точка» появятся <a href=\"https://www.retail.ru/rbc/pressreleases/vstretimsya-v-izumrudnom-gorode-vkusno-i-tochka-predstavlyaet-novuyu-kollektsiyu-kidz-kombo/\" target=\"_blank\" rel=\"noopener\">игрушки по второму «Волшебнику Изумрудного города</a>». Коробка «Кидз Комбо» превращается в замок: по перфорации можно поднять башни и открыть ворота.</p><h4>🗂 Дизайн и индустрия: что нас заинтересовало</h4><p>1. У Hiberg <a href=\"https://dprofile.ru/case/204998/hiberg-rebrending\" target=\"_blank\" rel=\"noopener\">новая айдентика от «ТУТКОВБУДКОВ</a>». Две горные вершины в логотипе собрали в один знак, а чёрно-зелёное свечение перенесли на сайт, карточки товаров и наружку.<br>2. Google <a href=\"https://design.google/library/google-ai-era-visual-identity\" target=\"_blank\" rel=\"noopener\">показал, как перерисовал логотип</a>. Взяли за основу Google Sans Flex, вручную довели формы G и обеих o, сделали цвета ярче.<br>3. <a href=\"https://linii.ru/en/projects/talatu-merch/\" target=\"_blank\" rel=\"noopener\">Дрипы в банке для краски</a>. Так LINII, TALATU и The Welder Catherine сделали мерч, который вошёл в <a href=\"https://www.sostav.ru/publication/itogi-goda-2026-luchshie-proekty-v-brendinge-89765.html\" target=\"_blank\" rel=\"noopener\">тройку лауреатов Sostav по брендингу</a>.<br>4. На Netflix вышел новый фильм Финчера про Клиффа Бута. Смотрим, <a href=\"https://www.netflix.com/tudum/features/the-crafts-of-cliff-booth\" target=\"_blank\" rel=\"noopener\">как команда собрала Лос-Анджелес 1977-го</a>. Для кинотеатра из первой сцены, например, склеили несколько локаций и декораций.</p><h4>🗂 Рекомендуем посмотреть</h4><p>1. <a href=\"https://madegooddesigns.com/tools/paper-snowflake-template/\" target=\"_blank\" rel=\"noopener\">Конструктор снежинок</a>- снежинку можно скачать в SVG или PNG, схему сгибов и вырезов - в PDF.<br>2. <a href=\"https://skillbox.ru/media/design/soviet-postcards/\" target=\"_blank\" rel=\"noopener\">История страны в 38 новогодних открытках</a>. От первых послереволюционных поздравлений до зайцев Владимира Зарубина.<br>3. «<a href=\"https://www.sostav.ru/publication/spasibo-chto-pomenyali-nam-shrift-89660.html\" target=\"_blank\" rel=\"noopener\">Спасибо, что поменяли нам шрифт</a>». Дмитрий Николаев из BBDO разобрал пять ребрендингов года. Четыре из них, по его словам, пришлось погуглить.<br>4. <a href=\"https://creatureartteacher.com/Paperpop/\" target=\"_blank\" rel=\"noopener\">PaperPop</a> - рисованная покадровая анимация прямо в браузере. Аарон Блейз, сорежиссёр «Братца медвежонка», показывает, как оживить лису. Есть бесплатная версия.</p><h4>🗂 Визуалы, которые мы заметили</h4><p>1. Sainsbury’s и Sketch Events <a href=\"https://sketchevents.co.uk/project/sainsburys-sleighburys/\" target=\"_blank\" rel=\"noopener\">подвесили фургон и сани над Лондоном</a>. Олени гонятся за фургоном с морковкой. Фургон настоящий, его облегчили и подняли краном.<br>2. <a href=\"https://pickles.team/blog/novogodnyaya-reklama-brendov-2026\" target=\"_blank\" rel=\"noopener\">17 праздничных кампаний мира</a>: есть кукольный стоп-моушн e.l.f. и лампочки «Сбера» на городских деревьях.<br>3. В «Гараже» до 10 января <a href=\"https://garagemca.org/event/art-experiment-forms\" target=\"_blank\" rel=\"noopener\">собирают ёлочные игрушки по мотивам модернизма</a>. Отталкиваются от бетона, стекла, стали и дерева.<br>4. План на январь после оливье: в дюссельдорфском Kunstpalast <a href=\"https://www.kunstpalast.de/en/event/gym/\" target=\"_blank\" rel=\"noopener\">поставили тренажёры среди картин и скульптур</a>.</p>",
+      "link": "https://t.me/rgby_feed/819",
+      "ratio": 0.843,
+      "gallery": [
+        {
+          "src": "news/tg/819.jpg",
+          "ratio": 0.843
+        },
+        {
+          "src": "news/tg/819-2.jpg",
+          "ratio": 0.843
+        },
+        {
+          "src": "news/tg/819-3.jpg",
+          "ratio": 0.843
+        },
+        {
+          "src": "news/tg/819-4.jpg",
+          "ratio": 0.843
+        },
+        {
+          "src": "news/tg/819-5.jpg",
+          "ratio": 0.843
+        }
+      ]
+    },
     {
       "id": "tg-818",
       "source": "tg",
@@ -382,21 +419,6 @@ window.RGBY_NEWS_TG = {
       "html": "<p>Спасибо всей команде RGBY и телеканалу ТВ-3 - <a href=\"https://dprofile.ru/case/167275/case\" target=\"_blank\" rel=\"noopener\">кейс оформления ID 2025</a> взял первое место в номинации 3D на DPFA 🌟</p>",
       "link": "https://t.me/rgby_feed/782",
       "ratio": 0.799
-    },
-    {
-      "id": "tg-781",
-      "source": "tg",
-      "status": "published",
-      "date": "2026-12-05",
-      "tag": "Награда",
-      "layout": "horizontal",
-      "title": "Лучшие проекты в номинации «3D» на Dprofile Award 2026",
-      "excerpt": "Победитель — RGBY — «Оформление ID-роликов для ТВ-3»; Призёры: — tribute cg — «Домклик. Маленькие истории больших сделок»; — MGC Creative Studio — «Однажды в…",
-      "cover": "news/tg/781.jpg",
-      "body": "Победитель — RGBY — «Оформление ID-роликов для ТВ-3»;\n\nПризёры:\n— tribute cg — «Домклик. Маленькие истории больших сделок»;\n— MGC Creative Studio — «Однажды в Анапе | Анимационный ролик»;\n— Cosmos Project — «LEGO DAY | МЕГАМАРКЕТ»;\n— 1:30 Studio | Poltorashka — «Яндекс 360 | 3D explainer video».\n\nПоздравляем авторов лучших работ — ваши проекты вдохновляют и задают ориентиры для всей дизайн-индустрии!\n\nБлагодарим всех участников за идеи, эксперименты и труд, вложенный в проекты. А членам жюри — за внимательную оценку каждой работы и профессиональный взгляд.\n\nОставайтесь с нами, чтобы первыми узнать о старте новой премии!",
-      "html": "<p><b>Победитель —</b><a href=\"https://dprofile.ru/case/167275/case\" target=\"_blank\" rel=\"noopener\"> </a><a href=\"https://dprofile.ru/case/167275/case\" target=\"_blank\" rel=\"noopener\">RGBY — «Оформление ID-роликов для ТВ-3»;</a></p><h4>Призёры:</h4><p>—<a href=\"https://dprofile.ru/case/198131/case\" target=\"_blank\" rel=\"noopener\"> </a><a href=\"https://dprofile.ru/case/198131/case\" target=\"_blank\" rel=\"noopener\">tribute cg — «Домклик. Маленькие истории больших сделок»;</a><br>—<a href=\"https://dprofile.ru/case/166607/case\" target=\"_blank\" rel=\"noopener\"> </a><a href=\"https://dprofile.ru/case/166607/case\" target=\"_blank\" rel=\"noopener\">MGC Creative Studio — «Однажды в Анапе | Анимационный ролик»;</a><br>—<a href=\"https://dprofile.ru/case/168517/case\" target=\"_blank\" rel=\"noopener\"> </a><a href=\"https://dprofile.ru/case/168517/case\" target=\"_blank\" rel=\"noopener\">Cosmos Project — «LEGO DAY | МЕГАМАРКЕТ»;</a><br>—<a href=\"https://dprofile.ru/case/158316/case\" target=\"_blank\" rel=\"noopener\"> </a><a href=\"https://dprofile.ru/case/158316/case\" target=\"_blank\" rel=\"noopener\">1:30 Studio | Poltorashka — «Яндекс 360 | 3D explainer video»</a>.</p><p><b>Поздравляем авторов лучших работ </b>— ваши проекты вдохновляют и задают ориентиры для всей дизайн-индустрии!</p><p>Благодарим всех участников за идеи, эксперименты и труд, вложенный в проекты. А членам жюри — за внимательную оценку каждой работы и профессиональный взгляд.</p><p>Оставайтесь с нами, чтобы первыми узнать о старте новой премии!</p>",
-      "link": "https://t.me/rgby_feed/781",
-      "ratio": 1.333
     }
   ]
 };
