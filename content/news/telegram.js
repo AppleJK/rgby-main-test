@@ -3,8 +3,23 @@
 // с тем же id ("tg-<номер поста>") и перекрывает эту карточку. Тип карточки — по хештегу поста (см. TAG_MAP в tg-news.mjs).
 window.RGBY_NEWS_TG = {
   "channel": "rgby_feed",
-  "updated": "2026-12-28T09:40:35Z",
+  "updated": "2026-12-29T19:52:47Z",
   "list": [
+    {
+      "id": "tg-825",
+      "source": "tg",
+      "status": "published",
+      "date": "2026-12-29",
+      "tag": "Событие",
+      "layout": "vertical",
+      "title": "Накрыли новогодний ужин вместе с коллегами из креативной индустрии!",
+      "excerpt": "Поучаствовали в интересной активности от Silver Mercury и с удовольствием теперь разглядываем этот стол",
+      "cover": "news/tg/825.jpg",
+      "body": "Поучаствовали в интересной активности от Silver Mercury и с удовольствием теперь разглядываем этот стол 🌟",
+      "html": "<p>Поучаствовали в интересной активности от Silver Mercury и с удовольствием теперь разглядываем <a href=\"https://t.me/SilverMercuryFest/6715\" target=\"_blank\" rel=\"noopener\">этот стол</a> 🌟</p>",
+      "link": "https://t.me/rgby_feed/825",
+      "ratio": 1
+    },
     {
       "id": "tg-819",
       "source": "tg",
@@ -404,21 +419,6 @@ window.RGBY_NEWS_TG = {
           "ratio": 0.843
         }
       ]
-    },
-    {
-      "id": "tg-782",
-      "source": "tg",
-      "status": "published",
-      "date": "2026-12-05",
-      "tag": "Награда",
-      "layout": "vertical",
-      "title": "Радуемся вместе с вами!",
-      "excerpt": "Спасибо всей команде RGBY и телеканалу ТВ-3 - кейс оформления ID 2025 взял первое место в номинации 3D на DPFA",
-      "cover": "news/tg/782.jpg",
-      "body": "Спасибо всей команде RGBY и телеканалу ТВ-3 - кейс оформления ID 2025 взял первое место в номинации 3D на DPFA 🌟",
-      "html": "<p>Спасибо всей команде RGBY и телеканалу ТВ-3 - <a href=\"https://dprofile.ru/case/167275/case\" target=\"_blank\" rel=\"noopener\">кейс оформления ID 2025</a> взял первое место в номинации 3D на DPFA 🌟</p>",
-      "link": "https://t.me/rgby_feed/782",
-      "ratio": 0.799
     }
   ]
 };
